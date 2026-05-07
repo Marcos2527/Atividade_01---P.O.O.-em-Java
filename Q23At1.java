@@ -14,7 +14,7 @@ public class Q23At1 {
             System.out.println("O ponto se encontra na Origem");
         } if (x == 0) {
             System.out.println("O ponto se encontra na Reta Y");
-        } if (x == 0) {
+        } if (y == 0) {
             System.out.println("O ponto se encontra na Reta X");
         } 
 
